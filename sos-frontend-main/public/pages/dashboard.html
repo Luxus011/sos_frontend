@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../css/output.css">
+</head>
+<body class="bg-gray-100 min-h-screen">
+  <header class="bg-white shadow">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-semibold text-gray-900">Dashboard</h1>
+      <div class="space-x-3">
+        <a href="../index.html" class="px-4 py-2 bg-gray-800 text-white rounded hover:bg-gray-900">Home</a>
+        <button id="logoutBtn" class="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10">
+    <div class="bg-white rounded-lg shadow p-8">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Welcome back!</h2>
+      <p class="text-gray-600 mb-6" id="welcomeText">Loading your profile...</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="border rounded-lg p-5 bg-gray-50">
+          <h3 class="text-lg font-semibold text-gray-800 mb-2">Profile</h3>
+          <p class="text-gray-700"><strong>Email:</strong> <span id="userEmail"></span></p>
+          <p class="text-gray-700"><strong>Name:</strong> <span id="userName"></span></p>
+          <p class="text-gray-700"><strong>Created:</strong> <span id="userCreated"></span></p>
+        </div>
+        <div class="border rounded-lg p-5 bg-gray-50">
+          <h3 class="text-lg font-semibold text-gray-800 mb-2">Quick links</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li><a href="login.html" class="text-blue-600 hover:underline">Login page</a></li>
+            <li><a href="register.html" class="text-blue-600 hover:underline">Register page</a></li>
+            <li><a href="../index.html" class="text-blue-600 hover:underline">Back to home</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/api/config.js"></script>
+  <script src="../js/api/apiclient.js"></script>
+  <script src="../js/api/auth/auth.js"></script>
+  <script src="../js/pages/dashboard.js"></script>
+</body>
+</html>
